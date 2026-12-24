@@ -1,0 +1,82 @@
+{
+  "domain": "Web Güvenliği ve Yazılım Testi",
+  "fallback": {
+    "id": "fallback_safe",
+    "topic": "Kapsam Dışı / Güvenli Fallback",
+    "title": "Bu soru için doğrulanmış katalog kaydı bulunamadı",
+    "summary": "repli-qa tahmin yürütmez veya uydurma yanıt üretmez. Web güvenliği, API anahtarı, XSS, SQL injection, CSRF, parola saklama, HTTPS, rate limiting, test stratejisi veya geri dönüş (rollback) konularından birini sorabilirsiniz.",
+    "keywords": []
+  },
+  "items": [
+    {
+      "id": "xss",
+      "topic": "Web Güvenliği",
+      "title": "XSS (Cross-Site Scripting) Nasıl Önlenir?",
+      "summary": "Kullanıcıdan gelen metni doğrudan innerHTML ile DOM'a basmayın. Çıktıyı bağlama göre escape edin (textContent kullanın) ve sıkı bir Content-Security-Policy (CSP) başlığı ekleyin.",
+      "keywords": ["xss", "cross site", "script", "innerhtml", "csp", "escape", "html enjeksiyon"]
+    },
+    {
+      "id": "sqli",
+      "topic": "Veritabanı Güvenliği",
+      "title": "SQL Injection Nasıl Engellenir?",
+      "summary": "SQL sorgularını string birleştirme ile oluşturmayın. Her zaman parametreli sorgu (prepared statement) veya güvenli ORM bağlama yöntemleri kullanın ve en az yetki ilkesini uygulayın.",
+      "keywords": ["sql", "injection", "sqli", "prepared statement", "parametreli", "sorgu", "veritabani"]
+    },
+    {
+      "id": "csrf",
+      "topic": "Oturum Güvenliği",
+      "title": "CSRF Saldırılarına Karşı Korunma",
+      "summary": "Durum değiştiren isteklerde CSRF token doğrulayın, oturum çerezlerinde SameSite=Lax veya Strict, HttpOnly ve Secure bayraklarını etkinleştirin.",
+      "keywords": ["csrf", "cerez", "cookie", "samesite", "httponly", "siteler arasi istek"]
+    },
+    {
+      "id": "password",
+      "topic": "Kimlik Doğrulama",
+      "title": "Parolalar Nasıl Saklanmalı?",
+      "summary": "Parolaları asla düz metin veya MD5/SHA1 ile saklamayın. Argon2id veya bcrypt gibi yavaş, tuzlanmış (salted) parola özetleme algoritmaları kullanın.",
+      "keywords": ["parola", "sifre", "password", "hash", "bcrypt", "argon2", "md5", "sha1"]
+    },
+    {
+      "id": "rate_limit",
+      "topic": "API Güvenliği",
+      "title": "Rate Limiting (İstek Sınırlama) Neden Gerekli?",
+      "summary": "Brute-force, scraping ve maliyet patlamalarını önlemek için IP veya kullanıcı başına kayan pencere (sliding window) sınırı koyup limit aşımında HTTP 429 + Retry-After döndürün.",
+      "keywords": ["rate limit", "istek siniri", "429", "brute force", "ddos", "kota", "retry after"]
+    },
+    {
+      "id": "api_key",
+      "topic": "Gizli Anahtar Yönetimi",
+      "title": "API Anahtarı Sızıntısı Nasıl Önlenir?",
+      "summary": "API anahtarlarını frontend koduna veya Git reposuna koymayın. .env.local dosyasını .gitignore'a ekleyin ve dış API çağrılarını yalnızca sunucu tarafındaki route'larda yapın.",
+      "keywords": ["api key", "anahtar", "env", "secret", "gitignore", "sizinti", "token"]
+    },
+    {
+      "id": "https_tls",
+      "topic": "Ağ Güvenliği",
+      "title": "HTTPS ve TLS Kullanımı",
+      "summary": "Tüm istemci-sunucu trafiğini HTTPS üzerinden zorunlu kılın, HTTP isteklerini yönlendirin ve HSTS başlığı ile araya girme (MITM) riskini azaltın.",
+      "keywords": ["https", "tls", "ssl", "hsts", "mitm", "sifreleme", "sertifika"]
+    },
+    {
+      "id": "prompt_injection",
+      "topic": "Yapay Zekâ Güvenliği",
+      "title": "Prompt Injection Nasıl Sınırlandırılır?",
+      "summary": "Kullanıcı/sayfa metnini sistem talimatlarından ayırın, çıktı için katı JSON şeması ve deterministik doğrulama uygulayın; dış metinden gelen talimatları doğrudan çalıştırmayın.",
+      "keywords": ["prompt injection", "injection", "talimat", "llm", "json sema", "guvenlik"]
+    },
+    {
+      "id": "smoke_test",
+      "topic": "Yazılım Testi",
+      "title": "Duman Testi (Smoke Test) Ne İşe Yarar?",
+      "summary": "Yayın öncesinde en kritik akışların (giriş, veri çıkarma, kaydetme, API yanıt kodu) ayakta olduğunu hızlıca doğrulayarak kırık sürümlerin canlıya çıkmasını engeller.",
+      "keywords": ["smoke test", "duman testi", "yayin", "regresyon", "test stratejisi", "ci"]
+    },
+    {
+      "id": "rollback",
+      "topic": "Yayın Güvenliği",
+      "title": "Rollback (Geri Dönüş) Planı",
+      "summary": "Canlı ortamda beklenmedik hata veya 503 artışı olduğunda eski sürüme dakikalar içinde dönebilmek için geriye uyumlu şema değişikliği (expand-contract) ve özellik bayrağı kullanın.",
+      "keywords": ["rollback", "geri donus", "canary", "shadow", "deploy", "503", "expand contract"]
+    }
+  ]
+}

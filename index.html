@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>repli-qa — Web Güvenliği Karar Yönlendiricisi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">RQ</span>
+        <div>
+          <strong>repli-qa</strong>
+          <small>YZM301 • Ödev 8 ("Üretme, Seç!")</small>
+        </div>
+      </div>
+      <span class="badge">Katalog: 10 Doğrulanmış Kayıt</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Doğrudan üretim yok, doğrulanmış katalogdan seçim.</h1>
+      <p class="muted">
+        Web güvenliği ve yazılım testi hakkında bir soru yazın. Sistem serbest metin uydurmak
+        yerine <code>catalog.json</code> içindeki en uygun kaydı deterministik skorlamayla seçer;
+        kapsam dışındaysa güvenli fallback döndürür.
+      </p>
+      <div class="quick-row" id="quickRow"></div>
+      <form id="askForm" class="ask-row">
+        <input id="qInput" type="text" placeholder="Örn: API anahtarı sızıntısı nasıl önlenir?" />
+        <button class="btn btn-primary" type="submit">Seç</button>
+      </form>
+      <div id="resultBox" class="result-box" hidden></div>
+    </section>
+
+    <section class="card">
+      <h2>Doğrulanmış Katalog</h2>
+      <div id="catalogList" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">repli-qa • Şener Hamza Dikici (YZM301 Ödev 8) • Tahmin yok, güvenli fallback var.</div>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

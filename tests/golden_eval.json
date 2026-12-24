@@ -1,0 +1,15 @@
+[
+  { "q": "XSS saldırısını nasıl önlerim?", "expectedId": "xss" },
+  { "q": "innerHTML yerine ne kullanmalıyım CSP gerekli mi", "expectedId": "xss" },
+  { "q": "SQL injection engellemek için prepared statement", "expectedId": "sqli" },
+  { "q": "CSRF token ve SameSite çerez ayarı", "expectedId": "csrf" },
+  { "q": "Parola hash için bcrypt mi argon2 mi kullanmalı", "expectedId": "password" },
+  { "q": "API rate limit 429 neden önemli", "expectedId": "rate_limit" },
+  { "q": "API key env dosyası gitignore sızıntı", "expectedId": "api_key" },
+  { "q": "HTTPS TLS ve HSTS başlığı ne işe yarar", "expectedId": "https_tls" },
+  { "q": "Prompt injection nasıl sınırlandırılır", "expectedId": "prompt_injection" },
+  { "q": "Smoke test duman testi neden yapılır", "expectedId": "smoke_test" },
+  { "q": "Canlıya aldıktan sonra rollback geri dönüş planı", "expectedId": "rollback" },
+  { "q": "En iyi makarna sosu tarifi nedir?", "expectedId": "fallback_safe" },
+  { "q": "Yarın hava durumu nasıl olacak?", "expectedId": "fallback_safe" }
+]
