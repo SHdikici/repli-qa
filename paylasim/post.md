@@ -6,5 +6,6 @@ Doğrulama için 13 etiketli sorudan oluşan tests/golden_eval.json hazırlandı
 
 Projeyi Antigravity ile geliştirdim.
 
+Tanıtım videosu: https://youtube.com/shorts/RFYhp1PIoMY
 Kaynak kod: https://github.com/SHdikici/repli-qa
 Canlı demo: https://repli-qa-shdikici.vercel.app
